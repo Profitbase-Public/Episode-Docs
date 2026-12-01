@@ -45,6 +45,12 @@ These actions automate the lifecycle of a planning cycle. [Create Work Process V
 
 <br/>
 
+## Reading SQL Report data
+
+[Get SQL Report data](./sql-report/get-sql-report-data.md) reads a dataset from a saved InVision SQL Report and returns it as a DataTable, ready to export to Excel or CSV, or process in a Function. The report's query, directives, and macros stay defined in InVision, so the Flow gets exactly what the report shows. You can pass parameters and an optional language code.
+
+<br/>
+
 ## Running custom scripts
 
 When the standard actions don't cover what you need, two action groups let you run custom code inside the InVision environment. [Execute SQL Script](./sql-script/execute-sql-script.md), [Execute long-running SQL Script](./sql-script/execute-long-running-sql-script.md), [returning a single value](./sql-script/execute-sql-script-returning-single-value.md), or [returning a DataPackage](./sql-script/execute-sql-script-returning-datapackage.md) — pick the variant matching the expected runtime and result shape. [Execute PowerShell script](./powershell/execute-powershell-script.md) and [Execute long-running PowerShell script](./powershell/execute-long-running-powershell-script.md) do the same for PowerShell.

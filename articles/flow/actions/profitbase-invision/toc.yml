@@ -110,6 +110,10 @@
       href: "powershell/execute-powershell-script.md"
     - name: "Execute long-running PowerShell script"
       href: "powershell/execute-long-running-powershell-script.md"  
+- name: "SQL Report"
+  items:
+    - name: "Get SQL Report data"
+      href: "sql-report/get-sql-report-data.md"
 - name: "SQL Script"
   items:
     - name: "Execute SQL Script"

@@ -46,6 +46,9 @@
 - name: Dynamics 365
   href: dynamics365/toc.yml
   topicHref: dynamics365/overview.md
+- name: Energi.AI
+  href: energi-ai/toc.yml
+  topicHref: energi-ai/overview.md
 - name: Excel
   href: excel/toc.yml
   topicHref: excel/overview.md

@@ -116,6 +116,19 @@ ResetHeader(); // Resets the header back to the default value
 
 
 
+## Let users select several values
+
+Set **Allow Multi Select** to let users select more than one value in a filter. To decide this when the Workbook loads, use **Allow Multi Select Expression** instead; it overrides **Allow Multi Select**.
+
+If you leave **Allow Multi Select** empty, a **DropDown** or **List** filter allows one value and a **CheckBoxList** filter allows several.
+
+In a **DropDown** filter with multi select, each selected value shows as a tag that the user can remove, and the list stays open while they pick.
+
+To read all the selected values, use `Filter(...).SelectedValues`; `SelectedValue` returns only the first one. See [Filter function](../programmingmodel/instructions/filter.md).
+
+<br/>
+
+
 
 ## See Also
 * [More about Filters](../../filters/index.md)

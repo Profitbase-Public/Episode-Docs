@@ -8,9 +8,10 @@ The action only creates the connection configuration. It does not call the Energ
 
 <br/>
 
-<!-- TODO (phase 2): add screenshot of the Create Energi.AI connection action -->
+![Flow where Create Energi.AI Connection builds a connection that two REST API Request actions use as their dynamic connection to get companies and an emissions summary for each company](/images/flow/energi-ai-create-connection.png)
 
-<br/>
+**Example** ![Example](/images/strz.jpg)  
+This flow builds an Energi.AI connection at runtime and uses it for every request in the Flow. **Create Energi.AI Connection** builds a connection from its `environment` and `apiKey` inputs, for example values passed to the Flow as parameters or read from your own database, and returns it on its `connection` output. **Energi.AI REST API Request** uses `connection` as its `dynamicConnection` and calls the `v3/company` endpoint to get the companies the API key has access to, returned as `companies`. On **Success**, [For each](../built-in/foreach.md) iterates the companies in `items` and exposes the current company as `item`. For each company, **Get Energi.AI emissions summary** ([REST API Request](./rest-api-request.md)) uses the same `connection` and calls the emissions summary endpoint for `item`, returning the result as `summary`. Use this pattern when API keys are stored outside Flow, for example one key per customer, so the same Flow can run against different Energi.AI accounts.
 
 ## Properties
 

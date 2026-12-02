@@ -4,7 +4,10 @@ The **REST API Request** action allows you to interact with the [Energi.AI v3 RE
 
 The action sends a single request and returns a single response.
 
-<!-- TODO (phase 2): add screenshot and example of a Flow that uses the REST API Request action -->
+![Flow where Energi.AI REST API Request gets the accessible companies, and a second REST API Request gets the emissions summary for each company](/images/flow/energi-ai-rest-api-request.png)
+
+**Example** ![Example](/images/strz.jpg)  
+This flow gets the emissions summary for every company an API key has access to. **Create Energi.AI Connection** ([Create Energi.AI connection](./create-connection.md)) builds a connection from `environment` and `apiKey` and returns it as `connection`. **Energi.AI REST API Request** uses `connection` as its `dynamicConnection`, is created from the **Get accessible companies** template, and calls the `v3/company` endpoint at its `URI`. It returns the companies as `companies`. On **Success**, [For each](../built-in/foreach.md) iterates the companies in `items` and exposes the current company as `item`. For each company, **Get Energi.AI emissions summary** is created from the **Get company emissions summary** template. It uses the same `connection`, replaces `{companyId}` in its `URI` with the id of `item`, and returns the typed response as `summary`. Use this pattern when you need to fan out a request per parent record — here, one emissions summary per company.
 
 <br/>
 
@@ -26,7 +29,7 @@ When you define a request manually, the default response type is [HttpResponse&l
 - The raw JSON response body.
 - Additional details such as the HTTP status code and any errors.
 
-When you start from a template, the response type is set to an `HttpResponse<T>` with a typed Energi.AI response object, so you can access the fields in the response directly. Check `IsSuccess` before accessing `Content`.
+When you start from a template, the response type is set to an `HttpResponse<T>` with a typed Energi.AI response object, so you can access the fields in the response directly. Check `IsSuccess` before accessing `Content`. All fields in the typed response objects are nullable, so a field that is missing from the API response is `null` instead of causing an error. Check for `null` before you use a field, for example before you iterate a list such as `Periods`.
 
 For further processing of larger responses, store the raw JSON response in a database or file storage, and use data transformation tools to convert it into the required format. For smaller responses, use the [Get JSON DataReader](../json/get-json-datareader.md) action to flatten the JSON to a tabular format.
 

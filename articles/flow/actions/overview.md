@@ -67,3 +67,8 @@ For integrating with HTTP-based APIs that don't have a dedicated category. [HTTP
 [Dynamics 365](./dynamics365/overview.md) integrates with Dynamics 365 Business Central. 
 [Fortnox](./fortnox/overview.md) and [Hogia](./hogia/overview.md) target Swedish platforms allong with [SIE](./sie/overview.md) file parsing. 
 [Finago Office](./finago-office/overview.md), [Monitor ERP](./monitor-erp/overview.md), [NetSuite](./netsuite/overview.md), [PowerOffice Go](./poweroffice-go/overview.md), [Tripletex](./tripletex/overview.md), [Visma](./visma/overview.md) (Visma Business NXT and Visma.Net), and [Xledger](./xledger/overview.md) target Nordic platforms. Most expose REST APIs through generic *REST API request* and *REST API request with paging* actions; Visma Business NXT and Xledger use GraphQL instead.
+
+<br/>
+
+#### Sustainability and ESG
+[Energi.AI](./energi-ai/overview.md) uploads energy usage data as data points and reads companies, portfolios, and emissions summaries through the Energi.AI v3 REST API.

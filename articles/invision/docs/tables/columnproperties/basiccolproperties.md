@@ -17,7 +17,8 @@ Below you will find a list of the basic **Column Properties**.
 | Width type                        | Specifies how the column should be sized. |
 | Width                             | Specifies the width if `Width type` is set to `Numeric`. |
 | Content Alignment                 | Specifies the alignment of the cell values of the column. |
-| Is Fixed                          | Specifies if the column is fixed / pinned to the left side of the grid. |
+| Fixed                             | Specifies whether the column is fixed / pinned to the left side of the grid. The grid fixes as many columns from the left as there are fixed columns, so place fixed columns first. |
+| Fixed Expression                  | A C# expression that is evaluated on the server before the layout is loaded. Return `"Left"` to fix the column or `"None"` to unfix it; `null` means `"None"`. Any other value keeps the **Fixed** setting. This value overrides the **Fixed** property. |
 | Conditional formatting            | Specifies styling and formatting rules for the column based on cell values. Due to performance reasons, we recommend specifying cell formatting using [Style Formulas](../calculations/cellnrowstylfunc.md), **SetRowStyle(…)** and **SetCellStyle(…)**, instead of the Conditional Formatting feature. |
 | Summmary Function                 | Specifies which summary function to apply the the column when the Summary Row feature of the data grid is enabled. Available functions are Default, Sum, Min, Max, Count, Average and None. For numeric columns, the default is Sum and for all other columns, the default is None. |
 

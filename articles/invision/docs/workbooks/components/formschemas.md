@@ -4,6 +4,16 @@
 
 <br/>
 
+## Actions
+<br/>
+
+### Unload Data
+Clears the data in the Form Schema, for example when the item it shows has been deleted. The form stays on the page: fields bound to Models are empty, and controls bound to Set Models show no rows. Dropdowns keep their options, because Lists and Dimensions are not cleared.
+
+The form's **Unload** event handler runs first. **Init** and **DataLoaded** do not run, so changes they make are not applied to the empty form. The next **Load Data** loads the data again.
+
+<br/>
+
 ## See Also
 
 * [Using the XML Editor](../../forms/formschemas/usingXMLedit.md)

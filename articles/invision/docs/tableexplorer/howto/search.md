@@ -14,7 +14,7 @@ Whether 'Search by Tags' is selected when the Table Explorer opens is set by the
 
 ### **Search by Tags – Not Selected**
 
-When **"Search by Tags"** is *not* selected, the search looks for matches in the **table name** or **short description** (e.g., "manage").  
+When **"Search by Tags"** is *not* selected, the search looks for matches in the table's **title**, **name**, **tags** or **short description** (e.g., "manage").  
 It then lists all **tables** that match the search.
 
 ![pic](https://profitbasedocs.blob.core.windows.net/images/table_explorer_search_tables.png)

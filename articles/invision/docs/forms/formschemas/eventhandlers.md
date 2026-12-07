@@ -85,7 +85,7 @@ This event is raised when the entire Workbook changes readonly mode. This typica
 <br/>
 
 **Unload**  
-The Unload event is raised when the Form Schema is removed from the page, and when a workbook runs **Unload Data** on it, before its data is cleared. Use it to unsubscribe from events raised outside the Form, or to do other cleanup.
+The Unload event is raised when the Form Schema is removed from the page, and when a workbook runs **Unload Data** on it. Use it to unsubscribe from events raised outside the Form, or to do other cleanup.
 <br/>
 
 **Example**

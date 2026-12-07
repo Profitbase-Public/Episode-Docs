@@ -13,9 +13,9 @@ Use this action to load or refresh the data in the Form Schema. The first time i
 <br/>
 
 ### Unload Data
-Clears the data in the Form Schema, for example when the item it shows has been deleted. The form stays on the page: fields bound to Models are empty, and controls bound to Set Models show no rows. Dropdowns keep their options, because Lists and Dimensions are not cleared.
+Takes the Form Schema back to how it was before its first **Load Data**, for example when the item it shows has been deleted. Its content is removed from the page, and unsaved changes are discarded.
 
-The form's **Unload** event handler runs first. **Init** and **DataLoaded** do not run, so changes they make are not applied to the empty form. The next **Load Data** loads the data again.
+The form's **Unload** event handler runs first. The next **Load Data** shows the form with its data again.
 
 <br/>
 

@@ -82,6 +82,8 @@
 - name: HTTP
   href: http/toc.yml
   topicHref: http/overview.md
+- name: Hypergene Flow
+  href: hypergene-flow/toc.yml  
 - name: Hypergene InVision
   href: profitbase-invision/toc.yml
   topicHref: profitbase-invision/overview.md

@@ -59,7 +59,7 @@ For integrating with HTTP-based APIs that don't have a dedicated category. [HTTP
 <br/>
 
 #### Hypergene products
-[Hypergene InVision](./profitbase-invision/overview.md) covers the planning, budgeting, and forecasting platform — Calculation Flows, Dimensions, Data Stores, Work Process Versions, File Storage, package deployment and upgrades, and custom SQL/PowerShell scripts. [Hypergene DevOps](./hypergene-devops/overview.md) manages whole InVision deployments through the AllSpark API — cloning customer environments for testing, or tearing them down when they're no longer needed. [Hypergene Portfolios](./hypergene-portfolios/overview.md) integrates with Hypergene Portfolios.
+[Hypergene InVision](./profitbase-invision/overview.md) covers the planning, budgeting, and forecasting platform — Calculation Flows, Dimensions, Data Stores, Work Process Versions, File Storage, package deployment and upgrades, and custom SQL/PowerShell scripts. [Hypergene DevOps](./hypergene-devops/overview.md) manages whole InVision deployments through the AllSpark API — cloning customer environments for testing, or tearing them down when they're no longer needed. [Hypergene Portfolios](./hypergene-portfolios/overview.md) integrates with Hypergene Portfolios. [Hypergene Planning](./hypergene-planning/overview.md) reads dimensions, KPIs, KPI values, BI table facts and tasks through the Hypergene Planning REST API.
 
 <br/>
 

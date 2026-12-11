@@ -55,11 +55,17 @@ The data object for the entire row.
 
 ## Function argument: services
 
-The **services** argument provides access to the Workbook API for raising the Custom Event on spreadsheet components (Tabels, Worksheets and SQL Reports) from custom rendered cells. This makes it possible to trigger actions in a Workbook when a user performs some action in a custom rendered cell.  
+The **services** argument gives a cell renderer access to Workbook services. Use it to raise the Custom Event on the host component (Tables, Worksheets and SQL Reports), translate texts, and read app variables. Raising the Custom Event lets you trigger actions in a Workbook when a user does something in a custom rendered cell.  
 <br/>
 
 **services.eventDispatcher**  
 Provides access to the eventDispatcher service that enables raising the Custom Event on the host component (Table, Worksheet or SQL Report)
+
+**services.localization**  
+Translates a text code into the user's language. `services.localization.translate(textCode)` returns the translated text, or `undefined` when the text code has no translation.
+
+**services.appVariables**  
+The app variables, for example `services.appVariables.MyVariable`. It is a copy: changing a value here does not change the app variable.
 
 > **Example**
 >

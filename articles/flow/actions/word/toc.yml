@@ -1,2 +1,4 @@
 - name: "Convert a Word file to Markdown"
   href: "convert-to-markdown.md"
+- name: "Convert a Word file to PDF"
+  href: "convert-to-pdf.md"

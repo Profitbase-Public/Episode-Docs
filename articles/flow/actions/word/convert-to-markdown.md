@@ -16,7 +16,7 @@ This Flow reads a documentation (Word file) from [OneDrive](../onedrive/read-fil
 | Name                 | Required | Description    |
 | -------------------- | -------- | ------------------------------------------------------------------- |
 | Title                | No |   The title of the action.                    |
-| File data            | Yes | Specifies the source of the Word file, which can either be a Stream or a Byte Array. |
+| File data            | Yes | Specifies the source Word file, which can either be a Stream or a Byte Array. |
 | Conversion engine    | Yes | Select the engine to use in conversion, see below for details. |
 | Result variable name | Yes | The name of the variable in which the result will be stored. |
 | Description          | No | Additional notes or comments about the action or configuration. |

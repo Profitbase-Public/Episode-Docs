@@ -54,3 +54,5 @@
   href: "update-entity.md"
 - name: "Vector search tool"
   href: "vector-search-tool.md"
+- name: "Create logger"
+  href: "create-logger.md"

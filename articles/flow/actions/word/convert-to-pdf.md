@@ -3,9 +3,9 @@
 Converts a Word file to PDF or PDF/A.  
 PDF/A is an ISO-standardized subset of PDF (ISO 19005) designed for long-term archiving. Its main use cases are:  
 - **Long-term preservation**: documents must look the same and remain readable decades from now, regardless of software, operating system, or vendor.
-- **Self-containment**: everything needed to render the document must be embedded, including fonts, color profiles, and metadata. The document cannot depend on external resources.
+- **Self-containment**: everything needed to render the document must be embedded, including fonts, color profiles, and metadata. The document cannot depend on external resources.  
 
-Converts a Word file to PDF or PDF/A. The following output formats are supported:  
+The following output formats are supported:  
 - PDF
 - PDF/A-1b
 - PDF/A-2b

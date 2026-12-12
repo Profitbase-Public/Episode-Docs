@@ -93,6 +93,9 @@
 - name: Hypergene Portfolios
   href: hypergene-portfolios/toc.yml
   topicHref: hypergene-portfolios/overview.md
+- name: Hypergene Planning
+  href: hypergene-planning/toc.yml
+  topicHref: hypergene-planning/overview.md
 - name: JSON
   href: json/toc.yml
   topicHref: json/overview.md

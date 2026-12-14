@@ -6,8 +6,6 @@ The following APIs can be used in any [Execute Expression](../interactionmodel/w
 
 Takes a text code as input and returns the value in the language currently selected by the user, or `undefined` when the text code has no translation. If the text has interpolation params, you can pass an object with substitution variables to the method, and the interpolated text will be returned.
 
-`localize` returns the text directly. Earlier versions returned a Promise: code that uses `await` keeps working, but code that uses `.then(...)` must be changed.
-
 ##### API Definition
 
 ```javascript

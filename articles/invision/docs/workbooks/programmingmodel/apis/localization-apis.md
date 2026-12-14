@@ -1,15 +1,15 @@
 # Localization Service
 
-The following APIs can be used in any [Execute Expression](../interactionmodel/workbookactions.md#execute-expression) Actions or [Form Schema functions](../../../forms/formschemas/functions.md).
+The following APIs can be used in any [Execute Expression](../interactionmodel/workbookactions.md#execute-expression) Actions, [Form Schema functions](../../../forms/formschemas/functions.md) and custom cell renderers (as `services.app`).
 
 #### localize(string, object)
 
-Takes a text code as input and returns the value in the language currently selected by the user. If the text has interpolation params, you can pass an object with substitution variables to the method, and the interpolated text will be returned.
+Takes a text code as input and returns the value in the language currently selected by the user, or `undefined` when the text code has no translation. If the text has interpolation params, you can pass an object with substitution variables to the method, and the interpolated text will be returned.
 
 ##### API Definition
 
 ```javascript
-this.app.ui.localization.localize(textCode: string, interpolationParams?: {}) : Promise<string | undefined>
+this.app.ui.localization.localize(textCode: string, interpolationParams?: {}) : string | undefined
 ```
 
 
@@ -26,7 +26,7 @@ If the user has selected `English (en)` in the Options dialog in the app header,
 
 ```javascript
 
-const message = await this.app.ui.localization.localize('TC_ClientAdded');
+const message = this.app.ui.localization.localize('TC_ClientAdded');
 this.app.ui.dialogs.showMessage(message);
 
 ```
@@ -44,7 +44,7 @@ If the user has selected `Norwegian (no)` in the Options dialog, and the user na
 
 ```javascript
 
-const message = await this.app.ui.localization.localize('TC_UserDeleted', {
+const message = this.app.ui.localization.localize('TC_UserDeleted', {
     userName: this.app.variables.SYS.CurrentUserName
 });
 this.app.ui.dialogs.showMessage(message);

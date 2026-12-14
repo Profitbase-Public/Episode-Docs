@@ -28,8 +28,8 @@ function(eventArgs, services){
     // eventArgs.element - them cell HTML element (div)
     // services.eventDispatcher.raiseCustomEvent({prop: value}) - raises the Custom event on the component        
     // services.lib.html.sanitizeHtml(eventArgs.value) - removes usafe HTML content from the input string to protect against XSS attacks.  
-    // services.localization.translate('TXT_MyText') - the translated text (undefined when there is none)
-    // services.appVariables.MyVariable - reads an app variable (a copy: changes are not saved)
+    // services.app.ui.localization.localize('TXT_MyText') - the translated text (undefined when there is none)
+    // services.app.variables.MyVariable - reads an app variable
 
 	const btn = document.createElement('button');
     btn.style.width = '100%';

@@ -14,6 +14,8 @@
   href: "create-table.md"
 - name: "Create table from source"
   href: "create-table-from-source.md"
+- name: "Create logger"
+  href: "create-logger.md"
 - name: "Delete table"
   href: "delete-table.md"
 - name: "Execute command"
@@ -54,5 +56,4 @@
   href: "update-entity.md"
 - name: "Vector search tool"
   href: "vector-search-tool.md"
-- name: "Create logger"
-  href: "create-logger.md"
+

@@ -2,9 +2,9 @@
 
 Adds a sheet to an Excel workbook from a [DataTable](https://learn.microsoft.com/en-us/dotnet/api/system.data.datatable) or [DataReader](https://learn.microsoft.com/en-us/dotnet/api/system.data.idatareader). Each sheet has its own column mapping and formatting, so sheets in the same workbook can have completely different structures. Use the action several times, or inside a loop, to build a workbook with multiple sheets.
 
-![Flow where Add Customers sheet and Add Orders sheet each add a sheet from a SQL Server DataReader to the same Excel workbook before it is converted to a stream and uploaded to Azure Blob Storage](../../../../images/flow/excel-add-sheet.png)
+![Flow where Add Customers sheet and Add Orders sheet each add a sheet from a SQL Server DataReader to the same Excel workbook before it is converted to a stream and uploaded to Azure Blob Storage](/images/flow/excel-add-sheet.png)
 
-**Example** ![Example](../../../../images/strz.jpg)  
+**Example** ![Example](/images/strz.jpg)  
 This Flow exports customers and orders from SQL Server to one Excel file with two sheets. [Create or Open Excel workbook](./open-workbook.md) creates an empty workbook, and **Get Customers reader** ([Get DataReader](../sql-server/get-datareader.md)) runs in its **Use workbook** branch. **Add Customers sheet** takes the `workbook`, uses `customersReader` as `source`, and sets `sheetName` to name the new sheet. The `workbook` output is then passed to **Add Orders sheet**, which adds a second sheet from `ordersReader` with its own column mapping and formatting. After both sheets are added, **Convert workbook to file stream** ([Convert Excel workbook to file stream](./convert-workbook-to-file-stream.md)) produces the file, and **Upload workbook to blob** ([Upload Blob](../azure-blob-storage/upload-blob.md)) saves it to Azure Blob Storage.
 
 <br/>

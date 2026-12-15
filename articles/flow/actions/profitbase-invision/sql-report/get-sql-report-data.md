@@ -2,9 +2,9 @@
 
 Reads a dataset from a saved [InVision SQL Report](../../../../invision/docs/sqlreports.md) and returns it as a .NET [DataTable](https://learn.microsoft.com/en-us/dotnet/api/system.data.datatable). The action calls the InVision API, so it runs the dataset's query exactly as defined in the report, including its [directives](../../../../invision/docs/directives.md) and macros.
 
-![Get SQL Report Data](../../../../../images/flow/invision-get-sql-report-data.png)
+![Get SQL Report Data](/images/flow/invision-get-sql-report-data.png)
 
-**Example** ![Example](../../../../../images/strz.jpg)  
+**Example** ![Example](/images/strz.jpg)  
 This flow reads the `Yearly sales` dataset from an InVision SQL Report, passing the `@Year` parameter. It then [creates an Excel file](../../excel/create-excel-file-as-stream.md) from the returned DataTable and [uploads](../../azure-blob-storage/upload-blob.md) it to blob storage.
 
 > [!WARNING]

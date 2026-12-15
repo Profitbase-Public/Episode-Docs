@@ -56,6 +56,15 @@ You can now compose an Excel Workbook by adding multiple sheets to it. A typical
 
 <br/>
 
+## Get SQL Report data from Hypergene InVision
+You can now fetch a dataset from an InVision SQL Report directly in Flow. The new action runs the dataset's query through the InVision API, exactly as defined in the report, including its directives and macros. You can pass parameters and a language code, and the result is returned as a .NET DataTable.  
+The DataTable can be exported to Excel, CSV or Parquet, written to another database, sent to other API services, or used in calculations and any other process you build in Flow. The report keeps a single definition in InVision, so the Flow always produces what the report shows.  
+[Read more](../actions/profitbase-invision/sql-report/get-sql-report-data.md)
+
+![Get SQL Report Data](/images/flow/invision-get-sql-report-data.png)
+
+<br/>
+
 ## Pipe custom logs to a SQL Server database
 You can now send custom logs to a SQL Server database of your choice instead of the standard Flow log. This lets you put the log data to use, for example by having an AI analyze it.  
 At Hypergene, we use it to pipe detailed information about financial calculations from the Budgeting and Forecasting solution to the B&F database. Users can then ask an AI to explain a number: how it was calculated and which parameters and assumptions contributed to the final result.  

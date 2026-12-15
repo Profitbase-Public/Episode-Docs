@@ -101,6 +101,8 @@
 - name: Change log
   href: changelog.md
   items:
+    - name: December 2026
+      href: changelog/release-notes-dec-2026.md
     - name: November 2026
       href: changelog/release-notes-nov-2026.md
     - name: August 2026

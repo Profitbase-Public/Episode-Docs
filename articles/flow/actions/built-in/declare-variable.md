@@ -9,7 +9,7 @@ Declares a variable to store data while the Flow is executing.
 
 </br>
 
-![Declare Variable sample](../../../../images/flow/declare_variable-2.png)
+![Declare Variable sample](../../../../images/flow/declare-variable.png)
 
 **Example** ![Example](../../../../images/strz.jpg)  
 This flow counts files in an [Azure Files share](../azure-files/get-share-items-info.md). It declares and initializes a counter, lists the available file items, loops through the returned collection, [increments](./increment-value.md) the counter once per item, and [returns](./return.md) the final total.
@@ -21,7 +21,7 @@ This flow counts files in an [Azure Files share](../azure-files/get-share-items-
 ## Properties
 
 | Name            | Required | Description |
-|-----------------|-----------|------------|
+|-----------------|----------|-------------|
 | Variable Name   | No | The name of the variable. |
 | Required        | No | The type of data the variable holds. |
 | Initial Value   | No | A value or a C# expression to initialize the variable. |

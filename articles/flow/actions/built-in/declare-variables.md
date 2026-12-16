@@ -21,11 +21,13 @@ In short, this Flow automates the process of loading Excel data from Blob Storag
 
 ## Properties
 
-| Name            | Required | Description                                               |
-|-----------------|-----------|-----------------------------------------------------------|
-| Title                     | No | The title or name of the action.                                                 |
-| Variables   | Yes | Defined variables.                                  |
-| Description     | No | A brief description of the variable's purpose.            |
+| Name        | Required | Description |
+|-------------|-----------|------------|
+| Title       | No | The title or name of the action. |
+| Variables   | Yes | Defined variables. |
+| Description | No | A brief description of the variable's purpose. |
 
+
+### Define variables
 
 ![image](../../../../images/flow/declare-variables2.png)

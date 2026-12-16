@@ -1,53 +1,38 @@
-# Split a PDF document 
+# Split a PDF document
 
-Splits a PDF document and returns chunks of page(s) as byte array.
+Splits a PDF document into smaller chunks containing one or more pages each. Each chunk is returned as a byte array.
 
+This action is useful when you need to process a large PDF in smaller parts, for example by converting each chunk to Markdown. Processing smaller chunks usually reduces memory and CPU usage.
 
 
 ![Split PDF Into Chunks](../../../../images/flow/splitPDF_into_chunks.png)
 
 **Example** ![Example](../../../../images/strz.jpg)  
-This flow reads a PDF file from [OneDrive](../onedrive/read-file-from-onedrive-as-byte-array.md), splits it into smaller chunks, assigns a unique name to each chunk ([function](../built-in/function.md)), converts each chunk to a Word format, and uploads the resulting Word documents back to [OneDrive](../onedrive/upload-file-to-onedrive.md).
 
+This flow reads a large PDF file from [Azure Files](../azure-files/read-file-as-stream.md), splits it into smaller chunks of 10 pages each, and processes each chunk individually.
 
-The variable initialized at the beginning of the flow (called index) is used to track and generate unique names for each chunk of the PDF after it's split.
+Each chunk is [converted to Markdown](convert-to-markdown.md) and [saved as vectors](../sql-server/vector-save.md) in a SQL Server database table.
+The **Save vectors** action uses a [Text splitter](../ai/text-splitter.md) tool to split the Markdown text into even smaller chunks for the [Text embedder](../azure-ai/text-embedder.md) tool to create vectors from.
 
-When the PDF is split into multiple chunks (pages or groups of pages), each chunk must be saved and uploaded with a unique filename to avoid overwriting previous files and to maintain proper organization.
+An AI chat can then use the PDF content by querying these vectors.
 
-![Split PDF Into Chunks2](../../../../images/flow/splitPDF_into_chunks2.png)
-
-![Example](../../../../images/strz.jpg) We generate the variable first to start a counter (from 0) that we can increment for naming each file chunk.
-<br/>
-
-
-![Split PDF Into Chunks3](../../../../images/flow/splitPDF_into_chunks3.png)
-
-<br/>
-
-![Split PDF Into Chunks4](../../../../images/flow/splitPDF_into_chunks4.png)
-
-<br/>
-
-> [!NOTE]
-> Without this step, all chunks would have the same name, and only one file would remain on OneDrive.
-
-<br/>
+<br/> 
 
 ## Properties
 
-| Name                 | Required | Description                                                                                                   |
-| -------------------- | -------- | ------------------------------------------------------------------------------------------------------------- |
-| Title                | No |   The title of the action.                    |
-| File Data            | Yes | Specifies the source of the PDF file.                         |
-| Pages per chunk           | No | Defines how many pages should be included in each chunk.                         |
-| Chunk variable name | No | The name of the variable in which the chunk(s) will be stored. |
-| Description          | No | Additional notes or comments about the action or configuration. |
+| Name                | Required | Description |
+| --------------------| -------- | ----------- |
+| Title               | No | The title of the action. |
+| File data           | Yes | The PDF file to split, as a stream or byte array. |
+| Pages per chunk     | Yes | The maximum number of pages to include in each chunk. The final chunk may contain fewer pages. |
+| Chunk variable name | Yes | The name of the variable that will contain the PDF chunks. |
+| Description         | No | Additional notes or comments about the action or configuration. |
 
 <br/>
 
 ## Returns
 
-This action returns chunks of page(s) as a [byte](https://learn.microsoft.com/en-us/dotnet/api/system.byte) [array](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/arrays).
+This action returns an array of [byte](https://learn.microsoft.com/en-us/dotnet/api/system.byte) [arrays](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/arrays). Each byte array contains a chunk of the PDF.
 
 <br/>
 

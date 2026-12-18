@@ -33,4 +33,10 @@ SETCELLSTYLE(Total < 1000, "Total", "RedCell");
 
 - Both functions run on data load and after each recalculation.
 - Styling via these functions is additive — multiple rules can apply classes to the same row or cell.
+- The column name and the CSS class can be expressions. They are evaluated for each matching row, so they can use that row's values:
+
+  ```
+  SETCELLSTYLE(Budget > 0, "Actual", IF(Actual > Budget, "OverBudget", "WithinBudget"));
+  SETROWSTYLE(Actual < 0, IF(Actual < -10000, "LargeLoss", "Loss"));
+  ```
 - See [Row Styling rules](../rules/row-styling.md) for how these functions fit into the broader rule system.

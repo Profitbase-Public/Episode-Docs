@@ -12,7 +12,7 @@ The **Heading** Component is a UI element used to display text with a specific h
 
 ## Styling
 
-Component gives you oportunity to choose a specific heading level (e.g., H1, H2, H3 or Normal).  
+You choose the heading level in **Heading Type**: **Normal**, **Heading 1**, **Heading 2**, **Heading 3** or **Heading 4**.
 
 ![heading](https://profitbasedocs.blob.core.windows.net/images/heading2.png)
 

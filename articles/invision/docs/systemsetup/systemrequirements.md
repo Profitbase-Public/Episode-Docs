@@ -7,8 +7,9 @@ Hardware should be scaled based on expected load. The figures below are general 
 ## Application Server / VM  
 
 - Windows Server 2016 or higher
+- .NET 11: [ASP.NET Core Runtime 11.x.x Windows Hosting Bundle](https://dotnet.microsoft.com/en-us/download/dotnet/11.0) (required by InVision and Flow)
+- [.NET Desktop Runtime 11.x.x](https://dotnet.microsoft.com/en-us/download/dotnet/11.0) (required by Profitbase Installation Manager)
 - .NET Framework 4.8 Note! Only required if you want to install the Designer on the Application Server.
-- [ASP.NET Core Runtime 9.x.x Windows Hosting Bundle](https://dotnet.microsoft.com/en-us/download/dotnet/9.0)
 - PowerShell 7
 
 ##### Minimum hardware requirements for application server

@@ -8,8 +8,8 @@ To install Hypergene Flow on a local machine / VM, you need to do the following:
 1)  Make sure the [system requirements](on-premises-installation/system-requirements.md) are met.
 2)  Make sure your user account has the [required permissions](on-premises-installation/account-permissions.md) on the server.
 3)	Make sure that IIS is installed.
-4)	Install .NET 8 Hosting Bundle or higher.
-5)	Download and install Profitbase Installation Manager 5.3.0.8 or higher.
+4)	Install the .NET 11 Hosting Bundle (ASP.NET Core Runtime 11 Windows Hosting Bundle).
+5)	Download and install Profitbase Installation Manager 6.x.x.x or higher. It requires the .NET 11 Desktop Runtime.
 6)	Make sure that you have access to a SQL Server instance, either an on-premises instance or an Azure SQL Server instance.
 
 **During the installation you also need to**

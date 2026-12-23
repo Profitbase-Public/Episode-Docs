@@ -1,8 +1,8 @@
 # Step-by-step installation (On-premises)
 
-#### Step 1: Download and install .NET 8 Hosing Bundle	
+#### Step 1: Download and install .NET 11 Hosting Bundle	
 
-Download and install .NET 8 Hosing Bundle from [here](https://dotnet.microsoft.com/en-us/download/dotnet/8.0). 
+Download and install the ASP.NET Core Runtime 11 Windows Hosting Bundle from [here](https://dotnet.microsoft.com/en-us/download/dotnet/11.0). 
   
 <br/>
 
@@ -85,4 +85,4 @@ Message lock duration: **10 seconds**
 
 #### Step 5: Install the software using Profitbase Installation Manager
 
-1) Install Profitbase Installation Manager from [here](https://download.profitbase.com/installer). Choose version 5.3.0.8 or higher.
+1) Install Profitbase Installation Manager from [here](https://download.profitbase.com/installer). Choose version 6.x.x.x or higher. Profitbase Installation Manager requires the [.NET 11 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/11.0).
